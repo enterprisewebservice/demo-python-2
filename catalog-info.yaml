@@ -19,6 +19,7 @@ metadata:
   annotations:
     # ArgoCD apps from this template used tssc-gitops as the grouping
     argocd/app-selector: tssc/gitops=demo-python-2
+    datadoghq.com/dashboard-url: "https://deanpeterson.github.io/agent-diagrams/delivery-dashboard.html?org=enterprisewebservice&app=demo-python-2&embed=1"
     backstage.io/kubernetes-id: demo-python-2
     backstage.io/techdocs-ref: dir:. 
     janus-idp.io/tekton: demo-python-2
